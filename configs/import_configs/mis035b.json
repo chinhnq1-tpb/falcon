@@ -1,0 +1,9 @@
+{
+    "main_path": "//ho-file01/Report_Auto/Crs_Auto/MIS035B_FI",
+    "staging_path": "E:/ChinhNQ1/DATA/staging_data/mis035b",
+    "imported_path": "E:/ChinhNQ1/DATA/imported_data/mis035b",
+    "target_table": "MIS035B",
+    "preprocess_params": {},
+    "encoding": "utf-8",
+    "chunksize": 10000
+}

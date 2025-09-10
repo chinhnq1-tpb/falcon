@@ -1,0 +1,49 @@
+{
+  "main_path": "E:/a_ChinhNQ1/DATA/tmp/cl021",
+  "staging_path": "E:/a_ChinhNQ1/DATA/staging_data/cl021",
+  "imported_path": "E:/a_ChinhNQ1/DATA/imported_data/cl021",
+  "target_table": "CL021",
+  "preprocess_params": {
+    "cols_name_dict": {
+        "Mã CN": "BRANCH_CODE",
+        "Loại KH": "CUSTOMER_TYPE",
+        "Mã sản phẩm": "PRODUCT_CODE",
+        "Mã KH": "CUSTOMER_ID",
+        "Số TK vay": "CONTRACT_ID",
+        "Tên KH": "CUSTOMER_NAME",
+        "Loại tiền tệ": "CURRENCY",
+        "Số tiền giải ngân": "DISBURSEMENT_AMOUNT",
+        "Ngày GN": "DISBURSEMENT_DATE",
+        "Ngày đáo hạn": "MATURING_DATE",
+        "Lãi suất": "INTEREST_RATE",
+        "Lãi suất nội bộ": "INTERNAL_INTEREST_RATE",
+        "Dư nợ": "DUNO",
+        "Mục đích vay": "LOAN_PURPOSE",
+        "Mục đích vay cụ thể": "LOAN_PURPOSE_DETAIL",
+        "Mục đích vay quản trị nội bộ": "LOAN_PURPOSE_QTNB",
+        "Mã CBTD": "MA_CBTD"
+    },
+    "use_cols": [
+        "PROCESS_DATE",
+        "BRANCH_CODE",
+        "CUSTOMER_TYPE",
+        "PRODUCT_CODE",
+        "CUSTOMER_ID",
+        "CONTRACT_ID",
+        "CUSTOMER_NAME",
+        "CURRENCY",
+        "DISBURSEMENT_AMOUNT",
+        "DISBURSEMENT_DATE",
+        "MATURING_DATE",
+        "INTEREST_RATE",
+        "INTERNAL_INTEREST_RATE",
+        "DUNO",
+        "LOAN_PURPOSE",
+        "LOAN_PURPOSE_DETAIL",
+        "LOAN_PURPOSE_QTNB",
+        "MA_CBTD"
+    ]
+},
+  "encoding": "utf-8",
+  "chunksize": 10000
+}

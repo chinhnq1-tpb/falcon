@@ -1,0 +1,7 @@
+{
+    "dtype": {
+        "BRANCH_CODE": "str", 
+        "COUNTERPARTY": "str"
+    },
+    "date_col_name": "BACKUP_DATE"
+}

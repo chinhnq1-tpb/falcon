@@ -1,0 +1,24 @@
+{
+    "dtype": {
+        "PROCESS_DATE": "str",
+        "BRANCH_CODE": "str",
+        "CUSTOMER_TYPE": "str",
+        "PRODUCT_CODE": "str",
+        "CUSTOMER_ID": "str",
+        "CONTRACT_ID": "str",
+        "CUSTOMER_NAME": "str",
+        "CURRENCY": "str",
+        "DISBURSEMENT_AMOUNT": "float",
+        "DISBURSEMENT_DATE": "str",
+        "MATURING_DATE": "str",
+        "INTEREST_RATE": "float",
+        "INTERNAL_INTEREST_RATE": "float",
+        "DUNO": "float",
+        "LOAN_PURPOSE": "str",
+        "LOAN_PURPOSE_DETAIL": "str",
+        "LOAN_PURPOSE_QTNB": "str",
+        "MA_CBTD": "str"
+    }
+    ,
+    "date_col_name": "PROCESS_DATE"
+}

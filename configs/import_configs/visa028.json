@@ -1,0 +1,8 @@
+{
+    "staging_path": "E:/ChinhNQ1/DATA/staging_data/visa028",
+    "imported_path": "E:/ChinhNQ1/DATA/imported_data/visa028",
+    "target_table": "VISA028_CLEAN",
+    "preprocess_params": {},
+    "encoding": "utf-8",
+    "chunksize": 10000
+}

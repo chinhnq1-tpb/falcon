@@ -1,0 +1,23 @@
+{
+    "staging_path": "E:/ChinhNQ1/DATA/staging_data/visa031",
+    "imported_path": "E:/ChinhNQ1/DATA/imported_data/visa031",
+    "target_table": "VISA031_SV",
+    "preprocess_params": {
+                            "cols_name_dict": {
+                                "sogd": "so_giao_dich",
+                                "date": "ngay_giao_dich",
+                                "sothe": "card_number",
+                                "cardtype": "card_type",
+                                "trangthaithe": "card_status",
+                                "stkthe": "account_number",
+                                "sotien": "so_tien_tra_no",
+                                "acronym": "ma_acronym",
+                                "magd": "ma_gd",
+                                "motagd": "mo_ta_gd",
+                                "reversal": "danh_dau_khoan_reversal",
+                                "cif": "CUSTOMER_ID",
+                                "tenKH": "cust_name"
+                            }},
+    "encoding": "utf-8",
+    "chunksize": 10000
+}

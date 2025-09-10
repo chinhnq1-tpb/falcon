@@ -1,0 +1,19 @@
+{
+    "dtype": {
+        "BRANCH_CODE": "str",
+        "SOTHE": "str",
+        "CIF": "str",
+        "REFERENCE_NUMBER": "str",
+        "NGUYENTE": "float",
+        "TRANSACTION_CURRENCY": "str",
+        "QUYDOI": "float",
+        "PHI": "float",
+        "USER_DEF_FIELD3": "str",
+        "MCC": "str",
+        "MCC_CODE": "str",
+        "TID_ID": "str",
+        "MISCODE": "str",
+        "MA_KHUYEN_MAI": "str",
+        "TRANSACTION_ID": "str"
+    }
+}

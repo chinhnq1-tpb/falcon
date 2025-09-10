@@ -1,0 +1,13 @@
+{
+    "dtype": {
+        "BRANCH_CODE": "str",
+        "CIF": "str",
+        "CUST_AC_NO": "str",
+        "MA_CHUONG_TRINH": "str",
+        "MIS_CODE": "str",
+        "GLCODE": "str",
+        "CUST_CLASSIFICATION": "str",
+        "SAN_PHAM_CU_THE": "str"
+    },
+    "date_col_name": "BACKUP_DATE"
+}

@@ -1,0 +1,15 @@
+{
+    "dtype": {
+        "RPT_DT": "str",
+        "CUSTOMER_ID": "str",
+        "CUSTOMER_NAME": "str",
+        "TOTAL_NUM_OVERDUE": "int",
+        "MOST_RECENT_OVERDUE_DT": "str",
+        "NUM_OVERDUE_NORM": "int",
+        "NUM_OVERDUE_OD2": "int",
+        "NUM_OVERDUE_OD3": "int",
+        "NUM_OVERDUE_OD4": "int",
+        "NUM_OVERDUE_OD5": "int"
+    },
+    "date_col_name": "RPT_DT"
+}

@@ -1,0 +1,10 @@
+{
+    "path": "E:/ChinhNQ1/DATA/toi_cb/CB_TOI_202505.xlsx",
+    "target_table": "TOI_CB",
+    "file_type": "excel",
+    "preprocess_params": {
+        "name_dict": 
+        {"CompanyID": "COMPANY_ID"}},
+    "encoding": "utf-8",
+    "chunksize": 1000
+}

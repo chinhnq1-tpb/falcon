@@ -1,0 +1,13 @@
+{
+    "dtype": {
+        "So the": "str",
+        "Hang the": "str",
+        "Trang thai the": "str",
+        "So tai khoan the": "str",
+        "So tien tra no": "float",
+        "Mo ta giao dich": "str",
+        "Danh dau khoan reversal": "float",
+        "Ma KH": "str",
+        "sogd": "str"
+    }
+}

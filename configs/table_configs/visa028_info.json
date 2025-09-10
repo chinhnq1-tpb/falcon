@@ -1,0 +1,6 @@
+{
+    "dtype": {
+        "CUST_NO": "str",
+        "CIF": "str"
+    }
+}

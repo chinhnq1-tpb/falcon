@@ -1,0 +1,22 @@
+{
+  "main_path": "E:/a_ChinhNQ1/DATA/tmp/cl109",
+  "staging_path": "E:/a_ChinhNQ1/DATA/staging_data/cl109",
+  "imported_path": "E:/a_ChinhNQ1/DATA/imported_data/cl109",
+  "target_table": "CL109",
+  "preprocess_params": {
+    "cols_name_dict": {
+        "Mã KH": "CUSTOMER_ID",
+        "Tên KH": "CUSTOMER_NAME",
+        "Tổng số lần quá hạn": "TOTAL_NUM_OVERDUE",
+        "Ngày quá hạn gần nhất": "MOST_RECENT_OVERDUE_DT",
+        "Số lần phát sinh QH dưới 10 ngày": "NUM_OVERDUE_NORM",
+        "Số lần phát sinh QH từ 10 - 90": "NUM_OVERDUE_OD2",
+        "Số lần phát sinh QH từ 91 - 180 ngày": "NUM_OVERDUE_OD3",
+        "Số lần phát sinh QH từ 181 - 360 ngày": "NUM_OVERDUE_OD4",
+        "Số lần phát sinh QH từ trên 360 ngày": "NUM_OVERDUE_OD5"
+    },
+    "use_cols": ["RPT_DT","CUSTOMER_ID","CUSTOMER_NAME","TOTAL_NUM_OVERDUE","MOST_RECENT_OVERDUE_DT","NUM_OVERDUE_NORM","NUM_OVERDUE_OD2","NUM_OVERDUE_OD3","NUM_OVERDUE_OD4","NUM_OVERDUE_OD5"]
+                        },
+  "encoding": "utf-8",
+  "chunksize": 10000
+}
